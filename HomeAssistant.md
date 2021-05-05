@@ -8,6 +8,8 @@ Installasjonsguide: [Lenke](https://www.home-assistant.io/installation/raspberry
 
 Skriver operativsystem til SD-kort og booter Raspberry PI, med ConBee II koblet til.
 
+Går til denne adressen: [http://homeassistant.local:8123](http://homeassistant.local:8123) og får denne meldingen.
+
 ![](https://github.com/dervest/smarthus/blob/main/docs/ha-install.png)
 
 
