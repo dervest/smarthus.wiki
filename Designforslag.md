@@ -7,7 +7,7 @@ Her er prinsippskissa jeg jobber etter p.t (May 2021).
 Jeg har tatt noen valg om å benytte følgende:
 
 - Raspberry PI (R-PI) med [HomeAssistant](https://github.com/dervest/smarthus/wiki/HomeAssistant) installert.
-- Zigbee protokoll
+- Zigbee protokoll adapter ([Conbee II](https://www.phoscon.de/en/conbee2))
 - Benytte MQTT for overføring av data mellom Raspberry pi og skyserver
 - MQTT broker ligger på en skyserver
   - Fordelen er at:
