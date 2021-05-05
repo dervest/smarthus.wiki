@@ -2,7 +2,7 @@
 
 5. mai 2021
 
-Har kjøpt inn disse produktene til en enkel test av Zigbee og HomeAssistant. 
+Har kjøpt inn disse produktene til en enkel test av Zigbee og HomeAssistant. Produktnummerene er [Kjell & co](https://www.kjell.com/no) sine.
 
 | Prod# | Beskrivelse                                         | Pris  |
 | ----- | --------------------------------------------------- | ----- |
