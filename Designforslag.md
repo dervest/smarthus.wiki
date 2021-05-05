@@ -1,5 +1,3 @@
-# Designforslag
-
 Her er prinsippskissa jeg jobber etter p.t (May 2021).
 
 ![](https://github.com/dervest/smarthus/blob/main/docs/Smarthus-v4.png)
