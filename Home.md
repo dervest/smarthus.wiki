@@ -20,5 +20,5 @@ I tillegg ønsker jeg å ta et miljøbilde ut i naturen med jevne mellomrom.
 - Området er utsatt for tordenvær:
   - Sentral enhet bør kobles til UPS som tåler å kjøre ei stund.  
   - Sentral enhet må autostarte dersom strøm har vært borte ei stund.
-  - Sensorer bør gå på batteri
+  - Sensorer bør gå på batteri, og helst gi beskjed om gjenværende levetid på batteriet.
 
