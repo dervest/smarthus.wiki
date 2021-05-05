@@ -6,3 +6,7 @@ Programvaren fins her: [Lenke](https://www.home-assistant.io)
 Jeg velger anbefalt metode: **Home Assistant Operating System**
 Installasjonsguide: [Lenke](https://www.home-assistant.io/installation/raspberrypi)
 
+Skriver operativsystem til SD-kort og booter Raspberry PI, med ConBee II koblet til.
+
+
+
