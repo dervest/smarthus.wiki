@@ -10,6 +10,7 @@
 - Kan installere en MQTT broker. Vil det si at jeg ikke kan benytte en på skyserver?
 - Det er en integrasjon som starter opp en Time-Series database, InfluxDB.  Bør jeg heller benytte denne?  Installerte den og fikk putta inn data fra HomeAssistant i den.  Her må sensorene hardkodes i konfigurasjonsfila ser det ut til.
 - Grafana er mulig å installere. Det vil gi gode muligheter til å kjøre analyse/grafing.  Men er nok mest interessant dersom man bruker systemet i hjemmet, og ikke når dataene skal sendes ut.
+![](/docs/influxdb-query.png)
 - Endre litt på navngiving av sensorene... Fins det noen gode tips?
 - Klarer jeg å sette en sensor ute i boden, som klarer å kommunisere inn til Raspberry-PI'en (Koordinatoren).  Ser at lyspæra er en router, som kan benyttes til å lage en mesh.  Sensorene opptrer som "End-devices".
 
