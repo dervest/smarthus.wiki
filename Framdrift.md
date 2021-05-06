@@ -3,4 +3,13 @@
 - Installere [HomeAssistant](https://github.com/dervest/smarthus/wiki/HomeAssistant)
 - Kobler til ConBee II adapter og booter Raspberry PI.
 - La til deCONZ integrasjon for Zigbee, koblet till alle sensorer/lys, og lagte en enkel automasjon som skrur på lys dersom det er noen bevegelser i gangen.
+#### Undersøke mer...
+[Sjekke videre](https://github.com/dervest/smarthus/wiki/Sjekke-videre)
+
+- Må sjekke mer rundt sikkerheten
+- Kan installere en MQTT broker. Vil det si at jeg ikke kan benytte en på skyserver?
+- Det er en integrasjon som starter opp en Time-Series database, InfluxDB.  Bør jeg heller benytte denne?
+- Grafana er mulig å installere. Det vil gi gode muligheter til å kjøre analyse/grafing.  Men er nok mest interessant dersom man bruker systemet i hjemmet, og ikke når dataene skal sendes ut.
+- Endre litt på navngiving av sensorene... Fins det noen gode tips?
+- Klarer jeg å sette en sensor ute i boden, som klarer å kommunisere inn til Raspberry-PI'en (Koordinatoren).  Ser at lyspæra er en router, som kan benyttes til å lage en mesh.  Sensorene opptrer som "End-devices".
 
