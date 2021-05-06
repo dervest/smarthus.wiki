@@ -12,7 +12,7 @@ Jeg har tatt noen valg om å benytte følgende:
 - MQTT broker ligger på en skyserver
   - Fordelen er at:
     - jeg kan benytte samme MQTT broker til test oppsettet hjemme
-    - Jeg får tilgang til data fra "hytta" uten å være på stedet.
+    - jeg får tilgang til data fra "hytta" uten å være på stedet.
 - Vurderer å sette inn et 4G-kort i R-PI, som backup for opplasting til nettverk.
 
 ## Valg som må gjøres
