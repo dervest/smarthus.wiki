@@ -6,6 +6,7 @@
 ## Transport til sky
 - [ ] Kan installere en MQTT broker. Vil det si at jeg ikke kan benytte en på skyserver?
 - [ ] Det er en integrasjon som starter opp en Time-Series database, InfluxDB.  Bør jeg heller benytte denne?  Er det mulig å sette opp replikering?
+- [ ] Alternativt eksportere data til CSV og kopiere ut i skyen?
 
 ## Hva gjør jeg videre med dataene?
 - <del>[ ] Grafana er mulig å installere. Det vil gi gode muligheter til å kjøre analyse/grafing.  Men er nok mest interessant dersom man bruker systemet i hjemmet, og ikke når dataene skal sendes ut. </del>  Må evt kjøre grafana hos meg.
