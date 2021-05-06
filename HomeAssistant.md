@@ -12,4 +12,9 @@ Går til denne adressen: [http://homeassistant.local:8123](http://homeassistant.
 
 ![](https://github.com/dervest/smarthus/blob/main/docs/ha-install.png)
 
+## Konfigurering
+- Installerte deCONZ plugin som gir støtte for Zigbee.
+- Den spurte først om å legge til lysenheter, så gjorde det. Deretter la jeg til alle de andre devicene.  Det var en enkel prosess.
+- Satte opp en enkel test: Dersom det er noen bevegelser i gangen på kveldstid, så skrur ei lamp seg på i stua.
+
 
