@@ -8,7 +8,7 @@
 - [ ] Det er en integrasjon som starter opp en Time-Series database, InfluxDB.  Bør jeg heller benytte denne?  Er det mulig å sette opp replikering?
 
 ## Hva gjør jeg videre med dataene?
-- [ ] Grafana er mulig å installere. Det vil gi gode muligheter til å kjøre analyse/grafing.  Men er nok mest interessant dersom man bruker systemet i hjemmet, og ikke når dataene skal sendes ut.
+- <del>[ ] Grafana er mulig å installere. Det vil gi gode muligheter til å kjøre analyse/grafing.  Men er nok mest interessant dersom man bruker systemet i hjemmet, og ikke når dataene skal sendes ut. </del>  Må evt kjøre grafana hos meg.
 
 ## Sensorer
 - [ ] Endre litt på navngiving av sensorene... Fins det noen gode tips?
