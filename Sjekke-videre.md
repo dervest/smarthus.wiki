@@ -17,3 +17,6 @@
 
 ## Vurdere å lage egen OS installasjon
 - [ ] [Installere Docker](https://linuxhint.com/install_docker_raspberry_pi-2/)
+- [ ] [IOBroker](https://www.iobroker.net/#en/intro)
+- [ ] [zigbee2mqtt.io](zigbee2mqtt.io)
+   - [ ] [zigbee2mqtt.io on Docker](https://www.zigbee2mqtt.io/information/docker.html)
