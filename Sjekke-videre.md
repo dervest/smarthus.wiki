@@ -14,3 +14,6 @@
 ## Sensorer
 - [ ] Endre litt på navngiving av sensorene... Fins det noen gode tips?
 - [ ] Klarer jeg å sette en sensor ute i boden, som klarer å kommunisere inn til Raspberry-PI'en (Koordinatoren).  Ser at lyspæra er en router, som kan benyttes til å lage en mesh.  Sensorene opptrer som "End-devices".
+
+## Vurdere å lage egen OS installasjon.
+- [ ] [Installere Docker](https://linuxhint.com/install_docker_raspberry_pi-2/)
