@@ -20,3 +20,5 @@
 - [ ] [IOBroker](https://www.iobroker.net/#en/intro)
 - [ ] [zigbee2mqtt.io](zigbee2mqtt.io)
    - [ ] [zigbee2mqtt.io on Docker](https://www.zigbee2mqtt.io/information/docker.html)
+
+![zigbee2mqtt architecture](https://github.com/Koenkk/zigbee2mqtt/blob/master/images/architecture.png)
