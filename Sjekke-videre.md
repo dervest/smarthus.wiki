@@ -30,3 +30,6 @@
 - [ ] [zigbee: moving data from mqtt to influxdb - transforming strings to integers](https://dietrichschroff.blogspot.com/2020/12/zigbee-moving-data-from-mqtt-to.html)
 - [ ] [ZigBee@Linux: Getting Data from ZigBee Devices via MQTT to InfluxDB and Grafana](https://dietrichschroff.blogspot.com/2020/11/zigbeelinux-getting-data-from-zigbee.html)
 - [ ] [IoT - Home sensor data monitoring with MQTT, InfluxDB and Grafana](http://nilhcem.com/iot/home-monitoring-with-mqtt-influxdb-grafana)
+
+## Apache Nifi
+- [ ] [Setting Apache Nifi on Docker Containers](https://dzone.com/articles/setting-apache-nifi-on-docker-containers)
