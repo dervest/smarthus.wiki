@@ -25,3 +25,8 @@
 
 - [ ] [IoT Data Pipeline with MQTT, NiFi, and InfluxDB](https://www.baeldung.com/iot-data-pipeline-mqtt-nifi)
 ![IOT Architecture](https://www.baeldung.com/wp-content/uploads/2021/02/IoT-Architecture.jpg)
+
+## Influx
+- [ ] [zigbee: moving data from mqtt to influxdb - transforming strings to integers](https://dietrichschroff.blogspot.com/2020/12/zigbee-moving-data-from-mqtt-to.html)
+- [ ] [ZigBee@Linux: Getting Data from ZigBee Devices via MQTT to InfluxDB and Grafana](https://dietrichschroff.blogspot.com/2020/11/zigbeelinux-getting-data-from-zigbee.html)
+- [ ] [IoT - Home sensor data monitoring with MQTT, InfluxDB and Grafana](http://nilhcem.com/iot/home-monitoring-with-mqtt-influxdb-grafana)
