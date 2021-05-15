@@ -33,3 +33,6 @@
 
 ## Apache Nifi
 - [ ] [Setting Apache Nifi on Docker Containers](https://dzone.com/articles/setting-apache-nifi-on-docker-containers)
+
+## Meterologisk institutt
+- [Tilgjengelige datakilder](https://api.met.no/weatherapi/documentation)
