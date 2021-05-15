@@ -1,4 +1,9 @@
-### 05. mai 2021
+## 15. mai 2021
+HomeAssistant fungerer greit, men lærer ikke så mye av den underliggende teknologien. Har en del punkter jeg vil [sjekke mer](https://github.com/dervest/smarthus/wiki/Sjekke-videre) rundt. 
+
+
+
+## 05. mai 2021
 - Kjøpe inn sensorer og kontroller
 - Installere [HomeAssistant](https://github.com/dervest/smarthus/wiki/HomeAssistant)
 - Kobler til ConBee II adapter og booter Raspberry PI.
