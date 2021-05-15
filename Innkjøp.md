@@ -1,6 +1,6 @@
 ## Testfase
 
-5. mai 2021
+5. + 15. mai 2021
 
 Har kjøpt inn disse produktene til en enkel test av Zigbee og HomeAssistant. Produktnummerene er [Kjell & co](https://www.kjell.com/no) sine.
 
