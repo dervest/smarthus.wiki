@@ -1,6 +1,9 @@
 ## 15. mai 2021
 HomeAssistant fungerer greit, men lærer ikke så mye av den underliggende teknologien. Har en del punkter jeg vil [sjekke mer](https://github.com/dervest/smarthus/wiki/Sjekke-videre) rundt. 
 
+Vurdere ulike teknologier
+
+![](https://github.com/dervest/smarthus/blob/main/docs/dataflyt.png)
 
 
 
